@@ -1,0 +1,17 @@
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\bin\Release\net8.0\Mp3Cleaner.exe
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\bin\Release\net8.0\Mp3Cleaner.deps.json
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\bin\Release\net8.0\Mp3Cleaner.runtimeconfig.json
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\bin\Release\net8.0\Mp3Cleaner.dll
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\bin\Release\net8.0\Mp3Cleaner.pdb
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\bin\Release\net8.0\TagLibSharp.dll
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\Mp3Cleaner.csproj.AssemblyReference.cache
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\Mp3Cleaner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\Mp3Cleaner.AssemblyInfoInputs.cache
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\Mp3Cleaner.AssemblyInfo.cs
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\Mp3Cleaner.csproj.CoreCompileInputs.cache
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\Mp3Cleaner.csproj.Up2Date
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\Mp3Cleaner.dll
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\refint\Mp3Cleaner.dll
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\Mp3Cleaner.pdb
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\Mp3Cleaner.genruntimeconfig.cache
+C:\Users\Aswinth Kabilar\A_R_Software_Solutions\mp3\obj\Release\net8.0\ref\Mp3Cleaner.dll
